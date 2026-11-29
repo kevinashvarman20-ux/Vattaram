@@ -1,0 +1,128 @@
+{
+  "overview": {
+    "title": "Administrator Overview",
+    "subtitle": "Monitor standardized crops, regional vocabulary verification progress, and pilot district activity.",
+    "kpis": {
+      "products": "Total Products",
+      "vocabulary": "Vocabulary Entries",
+      "pending": "Pending Verification",
+      "verified": "Verified Expressions",
+      "farmers": "Registered Farmers"
+    },
+    "charts": {
+      "byDistrict": "Vocabulary by District (Demo)",
+      "verificationDist": "Verification Status Distribution",
+      "contributionsTrend": "Weekly Demo Contributions",
+      "byCategory": "Products by Category"
+    }
+  },
+  "products": {
+    "title": "Product Management",
+    "subtitle": "Manage standardized Tamil and English crop records.",
+    "addProduct": "Add Product",
+    "editProduct": "Edit Product",
+    "deleteTitle": "Remove Product?",
+    "deleteBody": "Confirm removing {{name}} from the sample product catalog.",
+    "columns": {
+      "id": "Product Code",
+      "tamil": "Tamil Name",
+      "english": "English Name",
+      "category": "Category",
+      "vocabCount": "Expressions",
+      "status": "Status",
+      "actions": "Actions"
+    }
+  },
+  "vocabulary": {
+    "title": "Regional Vocabulary Management",
+    "subtitle": "Inspect, verify, reject, or request clarification for recorded local expressions.",
+    "columns": {
+      "expression": "Local Expression",
+      "product": "Standardized Product",
+      "district": "District",
+      "language": "Language",
+      "status": "Status",
+      "source": "Source",
+      "actions": "Actions"
+    }
+  },
+  "verification": {
+    "title": "Verification Centre",
+    "subtitle": "Focused review queue for farmer-submitted regional agricultural expressions.",
+    "queueHeading": "Pending & Clarification Queue",
+    "similarHeading": "Similar Expressions for This Crop",
+    "remarksPlaceholder": "Enter mandatory audit remarks for this decision...",
+    "confirmTitle": "Confirm Verification Decision",
+    "confirmBody": "Record status change for \"{{name}}\" to {{status}}?",
+    "emptyQueue": "No submissions currently awaiting verification."
+  },
+  "districts": {
+    "title": "District Management",
+    "subtitle": "Initial Tamil Nadu pilot districts configured for Phase 2–3 rollout.",
+    "recordedLabel": "Recorded District Expressions",
+    "verifiedLabel": "Verified Expressions"
+  },
+  "farmers": {
+    "title": "Farmer Management",
+    "subtitle": "Privacy-conscious directory of registered pilot farmer accounts (sample demo records).",
+    "columns": {
+      "farmer": "Farmer",
+      "district": "District",
+      "registered": "Registration Date",
+      "contributions": "Contributions",
+      "status": "Account Status"
+    }
+  },
+  "knowledge": {
+    "title": "Agricultural Knowledge Management",
+    "subtitle": "Author, review, publish, and archive bilingual farming guidance.",
+    "addEntry": "Add Knowledge Entry",
+    "publish": "Publish",
+    "archive": "Archive",
+    "fields": {
+      "titleTa": "Title (Tamil)",
+      "titleEn": "Title (English)",
+      "contentTa": "Content (Tamil)",
+      "contentEn": "Content (English)"
+    }
+  },
+  "conversations": {
+    "title": "Conversation Monitoring",
+    "subtitle": "Review only consented conversation transcripts using anonymized farmer identifiers.",
+    "consentFilterNote": "Unconsented sessions are excluded automatically."
+  },
+  "regions": {
+    "title": "Regional Comparison",
+    "subtitle": "Compare verified regional vocabulary across Tirunelveli, Thanjavur, and Coimbatore without inventing unverified associations.",
+    "productSelector": "Select Product to Compare",
+    "unassignedSection": "Expressions Not Yet Assigned to a District",
+    "unassignedNote": "These expressions belong to the selected crop but have not yet been verified for a specific district."
+  },
+  "analytics": {
+    "title": "Analytics & Reports",
+    "subtitle": "Sample operational analytics illustrating vocabulary growth, verification balance, and referral workload.",
+    "cards": {
+      "farmerActivity": "Farmer Activity (Demo)",
+      "vocabGrowth": "Vocabulary Coverage",
+      "verificationProgress": "Verification Rate",
+      "referrals": "Expert Referrals"
+    }
+  },
+  "settings": {
+    "title": "Admin Settings",
+    "subtitle": "Configure profile, governance policies, verification thresholds, and inspect recent audit logs.",
+    "tabs": {
+      "profile": "Profile",
+      "permissions": "Permissions",
+      "verification": "Verification Policy",
+      "notifications": "Notifications",
+      "security": "Security",
+      "audit": "Audit Logs"
+    },
+    "emailLabel": "Email Address",
+    "permissionsNote": "Farmer, Expert, and Administrator role separation is enforced server-side in Phases 3–4 via Supabase Row Level Security and FastAPI token validation.",
+    "manualApprovalLabel": "Never auto-approve farmer vocabulary submissions",
+    "notifySubmissionLabel": "Alert reviewers when new regional expressions enter the queue",
+    "strictSecurityLabel": "Enforce consent-only conversation logging and server-side API secrets"
+  }
+}

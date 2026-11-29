@@ -1,0 +1,40 @@
+{
+  "overview": {
+    "title": "Agricultural Expert Overview",
+    "subtitle": "Validate regional agricultural expressions, review bilingual farming guides, and answer escalated farmer queries.",
+    "kpis": {
+      "assigned": "Assigned Reviews",
+      "pending": "Pending Validations",
+      "completed": "Completed Validations",
+      "referrals": "Open Farmer Referrals"
+    },
+    "recentQueue": "Priority Validation Queue"
+  },
+  "validation": {
+    "title": "Vocabulary Validation",
+    "subtitle": "Compare regional expressions, verify district context, and record expert decisions with audit notes.",
+    "notesPlaceholder": "Add agricultural or linguistic review notes...",
+    "compareHeading": "Existing Expressions for Selected Crop"
+  },
+  "knowledge": {
+    "title": "Agricultural Knowledge",
+    "subtitle": "Author and review verified Tamil and English farming guidance."
+  },
+  "referrals": {
+    "title": "Farmer Query Referrals",
+    "subtitle": "Respond to complex crop questions escalated from the AI assistant.",
+    "responseLabel": "Expert Guidance Response",
+    "responsePlaceholder": "Write clear, safe Tamil or English agricultural advice...",
+    "submitResponse": "Submit Expert Response"
+  },
+  "history": {
+    "title": "Validation History",
+    "subtitle": "Audit record of reviewed expressions, status transitions, and reviewer remarks."
+  },
+  "profile": {
+    "title": "Expert Profile & Settings",
+    "subtitle": "Manage agricultural specialist profile, language preference, and review workspace settings.",
+    "specialtyLabel": "Specialization Area",
+    "specialtyValue": "Tamil Nadu Regional Crop Agronomy & Dialect Taxonomy (Demo)"
+  }
+}

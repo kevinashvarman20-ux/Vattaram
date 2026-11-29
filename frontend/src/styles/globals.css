@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f8f3;
+  --foreground: #202923;
+  --card: #ffffff;
+  --card-foreground: #202923;
+  --popover: #ffffff;
+  --popover-foreground: #202923;
+  --primary: #176b45;
+  --primary-foreground: #ffffff;
+  --secondary: #edf3ea;
+  --secondary-foreground: #202923;
+  --muted: #edf3ea;
+  --muted-foreground: #737b75;
+  --accent: #78a96b;
+  --accent-foreground: #ffffff;
+  --destructive: #c94d4d;
+  --destructive-foreground: #ffffff;
+  --border: #e3e8e1;
+  --input: #e3e8e1;
+  --ring: #176b45;
+  --radius: 0.625rem;
+
+  --status-verified: #27845a;
+  --status-pending: #d99a32;
+  --status-rejected: #c94d4d;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-verified: var(--status-verified);
+  --color-pending: var(--status-pending);
+  --color-rejected: var(--status-rejected);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --font-sans: "Geist", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
+  --font-heading: "Outfit", "Noto Sans Tamil", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-tamil: "Noto Sans Tamil", "Geist", system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--background);
+    color: var(--foreground);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  html.lang-ta,
+  html.lang-ta body,
+  html.lang-ta h1,
+  html.lang-ta h2,
+  html.lang-ta h3,
+  html.lang-ta h4 {
+    font-family: var(--font-tamil);
+  }
+
+  body {
+    @apply bg-background text-foreground min-h-screen;
+    margin: 0;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.015em;
+  }
+}
+
+.font-tamil {
+  font-family: var(--font-tamil);
+}

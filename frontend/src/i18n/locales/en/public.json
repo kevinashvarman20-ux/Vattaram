@@ -1,0 +1,249 @@
+{
+  "landing": {
+    "badge": "Voice-First Tamil Nadu AgriTech",
+    "heroTitle": "Your Language. Your Agriculture. One Connection.",
+    "heroDesc": "Speak naturally in your local language. Discover agricultural products, regional names and farming knowledge with VATTARAM AgriVoice.",
+    "primaryCta": "Start Speaking",
+    "secondaryCta": "Explore Vocabulary",
+    "heroImageAlt": "Tamil Nadu farmer speaking naturally into a smartphone in a sunlit agricultural field",
+    "voiceCard": {
+      "label": "Example Voice Recognition (Demo)",
+      "spokenLabel": "Farmer Spoken Input (ta-IN)",
+      "spokenSample": "“எங்க ஊர்ல மல்லாட்டை பயிருக்கு எப்ப தண்ணீர் விடணும்?”",
+      "matchedLabel": "Matched Product",
+      "matchedName": "Groundnut — வேர்க்கடலை",
+      "statusNote": "Colloquial match identified · District association unverified"
+    },
+    "problem": {
+      "eyebrow": "The Challenge",
+      "title": "One Crop. Seven Local Names. Zero Digital Match.",
+      "body": "Across Tamil Nadu districts, farmers speak in living regional dialects. Conventional farm software expects one standardized term—leaving spoken queries misunderstood or unanswered.",
+      "points": [
+        "Regional dialects vary across delta, southern, and western belts.",
+        "Text-heavy forms slow down everyday field decisions.",
+        "Unverified crowd data risks confusing distinct crops."
+      ]
+    },
+    "workflow": {
+      "eyebrow": "How VATTARAM Works",
+      "title": "From Spoken Dialect to Verified Guidance",
+      "steps": [
+        {
+          "title": "Farmer Speaks",
+          "body": "Speak naturally in Tamil (ta-IN) or switch to text anytime."
+        },
+        {
+          "title": "Normalize & Match",
+          "body": "The vocabulary engine searches verified and colloquial expressions."
+        },
+        {
+          "title": "Verify Context",
+          "body": "Confirmed product IDs and honest verification badges are surfaced."
+        },
+        {
+          "title": "Simple Reply",
+          "body": "Listen in clear Tamil audio or read reliable farming guidance."
+        }
+      ]
+    },
+    "groundnut": {
+      "eyebrow": "Live Vocabulary Demonstration",
+      "title": "Groundnut — வேர்க்கடலை",
+      "subtitle": "All seven Tamil expressions below connect to one standardized Oilseed Crop record, while preserving verification status without inventing district mappings.",
+      "cta": "Inspect Groundnut Record"
+    },
+    "features": {
+      "eyebrow": "Three Focused Workspaces",
+      "title": "Built for Clarity Across Every Role",
+      "items": [
+        {
+          "title": "Farmer Workspace",
+          "body": "Large Tamil voice controls, product identification, and simple crop assistance designed for mobile first."
+        },
+        {
+          "title": "Agricultural Expert Review",
+          "body": "Structured validation queue to verify colloquial expressions, compare alternatives, and answer farmer referrals."
+        },
+        {
+          "title": "Administrator Governance",
+          "body": "Product catalog management, district rollout controls, and consent-aware monitoring with full audit history."
+        }
+      ]
+    },
+    "targets": {
+      "eyebrow": "Project Targets (Planned Scope)",
+      "title": "Measured Rollout Goals — Not Fabricated Claims",
+      "note": "The figures below represent our phased development targets for pilot readiness, not claimed live achievements.",
+      "items": [
+        {
+          "value": "3 Districts",
+          "label": "Initial pilot target (Tirunelveli, Thanjavur, Coimbatore)"
+        },
+        {
+          "value": "ta-IN + EN",
+          "label": "Separate UI and spoken response language settings"
+        },
+        {
+          "value": "100% Audited",
+          "label": "Every regional term approval logged before marking Verified"
+        }
+      ]
+    },
+    "finalCta": {
+      "title": "Explore the Voice-First Farmer Workspace",
+      "body": "Preview the bilingual Farmer, Expert, and Administrator dashboards or inspect the Groundnut demonstration vocabulary.",
+      "primary": "Open Farmer Workspace",
+      "secondary": "Register Account"
+    }
+  },
+  "about": {
+    "eyebrow": "About VATTARAM",
+    "title": "Bridging Regional Tamil Vocabulary and Reliable Agricultural Knowledge",
+    "subtitle": "Speak Local. Connect Agriculture. Designed so farmers never have to translate their own dialect to receive trustworthy guidance.",
+    "sections": [
+      {
+        "title": "Our Vision",
+        "body": "Make digital agricultural assistance accessible to every farmer in Tamil Nadu in the exact words they speak at the field edge."
+      },
+      {
+        "title": "The Problem",
+        "body": "A single crop like Groundnut carries half a dozen everyday Tamil names. Search systems built on one canonical label fail farmers before assistance even begins."
+      },
+      {
+        "title": "Our Solution",
+        "body": "VATTARAM maps colloquial and regional expressions to standardized crop identifiers, separating verified agricultural vocabulary from unverified guesses."
+      },
+      {
+        "title": "Our Innovation",
+        "body": "AI assistance is strictly grounded in verified Supabase vocabulary records and expert-reviewed knowledge rather than open-ended model speculation."
+      },
+      {
+        "title": "Who Benefits",
+        "body": "Farmers gain effortless voice access, Agricultural Experts preserve regional linguistic heritage accurately, and Administrators oversee clean regional taxonomies."
+      },
+      {
+        "title": "Future Vision",
+        "body": "Starting with Tirunelveli, Thanjavur, and Coimbatore pilot datasets before expanding across additional Tamil Nadu districts with expert validation."
+      }
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "Platform Workflow",
+    "title": "How Voice Matching & Verification Work Together",
+    "subtitle": "AI guesses are never treated as verified agricultural vocabulary. Every expression follows a transparent lifecycle.",
+    "flowSteps": [
+      {
+        "step": "01",
+        "title": "Farmer Speaks",
+        "body": "The farmer taps the microphone and speaks naturally in Tamil (ta-IN) or enters text manually."
+      },
+      {
+        "step": "02",
+        "title": "Speech Becomes Text",
+        "body": "Browser Web Speech API (Phase 7) produces a readable Tamil transcript on screen for immediate confirmation."
+      },
+      {
+        "step": "03",
+        "title": "AI Understands the Expression",
+        "body": "Colloquial phrasing is parsed alongside selected district and preferred response language."
+      },
+      {
+        "step": "04",
+        "title": "Regional Vocabulary Is Searched",
+        "body": "Normalized Tamil Unicode matching searches verified and candidate regional expressions."
+      },
+      {
+        "step": "05",
+        "title": "Product Is Identified",
+        "body": "The standardized crop (e.g. Groundnut — வேர்க்கடலை) is returned with honest verification and district status, asking for clarification if ambiguous."
+      },
+      {
+        "step": "06",
+        "title": "Relevant Information Is Presented",
+        "body": "Expert-reviewed farming guidance is displayed in clear Tamil and optionally spoken aloud."
+      }
+    ],
+    "verificationTitle": "Vocabulary Verification Lifecycle",
+    "verificationSteps": [
+      "Farmer submits local expression with optional district context (automatically saved as Pending).",
+      "Agricultural Expert or Admin inspects similar terms and regional usage notes.",
+      "Reviewer Approves, Requests Clarification, or Rejects with mandatory audit remarks.",
+      "Only Approved records appear as Verified across search and AI grounding."
+    ]
+  },
+  "explore": {
+    "eyebrow": "Public Vocabulary Catalog",
+    "title": "Explore Agricultural Vocabulary",
+    "subtitle": "Search standardized crops and inspect known Tamil expressions with transparent verification status.",
+    "searchPlaceholder": "Search Tamil or English name (e.g., மல்லாட்டை, Groundnut)...",
+    "expressionsCount": "{{count}} recorded expressions",
+    "productDetails": {
+      "backToExplore": "Back to Explore Vocabulary",
+      "recordedExpressions": "Recorded Expressions",
+      "expressionCol": "Local Expression",
+      "typeCol": "Type",
+      "districtCol": "District Association",
+      "statusCol": "Verification",
+      "notesCol": "Usage Context",
+      "tryIdentify": "Test in Product Identification"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Sign in to VATTARAM",
+      "subtitle": "Access your Farmer, Agricultural Expert, or Administrator workspace.",
+      "identifierLabel": "Email or Phone Number",
+      "identifierPlaceholder": "name@example.com or 9876543210",
+      "passwordLabel": "Password",
+      "forgotPassword": "Forgot password?",
+      "forgotNotice": "Enter your email address above and click Forgot password when Supabase Auth is configured, or use demo workspace preview below.",
+      "submit": "Sign In",
+      "noAccount": "New to VATTARAM AgriVoice?",
+      "registerLink": "Create an account",
+      "demoRoleTitle": "Phase 2 UI Preview Access",
+      "demoRoleBody": "Live authentication connects in Phase 4. Choose a workspace to preview immediately:"
+    },
+    "register": {
+      "title": "Create VATTARAM Account",
+      "subtitle": "Register as a Farmer, Agricultural Expert, or Administrator.",
+      "fullName": "Full Name",
+      "phone": "Phone Number",
+      "email": "Email Address",
+      "password": "Password",
+      "role": "Role",
+      "district": "District",
+      "preferredLanguage": "Preferred Interface Language",
+      "submit": "Create Account",
+      "farmerRoleFixedNotice": "New self-registered accounts are created as Farmer accounts. Expert and Administrator roles are provisioned by an Administrator.",
+      "hasAccount": "Already have an account?",
+      "loginLink": "Sign in"
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact & Help",
+    "title": "Support & Platform Guidance",
+    "subtitle": "Send feedback about regional agricultural vocabulary or review platform usage guidance.",
+    "formTitle": "Send a Message",
+    "name": "Your Name",
+    "emailOrPhone": "Email or Phone",
+    "topic": "Topic",
+    "message": "Message",
+    "submit": "Send Inquiry (Demo)",
+    "sentSuccess": "Inquiry preview recorded. Live support routing will connect in production deployment.",
+    "helpTitle": "Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Why are some expressions marked Pending instead of Verified?",
+        "a": "VATTARAM never treats AI guesses or unreviewed submissions as verified vocabulary. An Agricultural Expert or Administrator must review each term first."
+      },
+      {
+        "q": "Can I use an English screen while speaking in Tamil?",
+        "a": "Yes. Interface language and speech response language are stored as separate settings in your profile and voice assistant."
+      },
+      {
+        "q": "Are official hotline numbers active yet?",
+        "a": "No official phone or support email is published during Phase 2 UI development; official support channels will be configured prior to production release."
+      }
+    ]
+  }
+}
